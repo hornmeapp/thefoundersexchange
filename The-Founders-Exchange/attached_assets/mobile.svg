@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 97.53 49.45">
+  <!-- Generator: Adobe Illustrator 29.7.1, SVG Export Plug-In . SVG Version: 2.1.1 Build 8)  -->
+  <defs>
+    <style>
+      .st0, .st1, .st2, .st3 {
+        fill: #fff;
+      }
+
+      .st1 {
+        font-size: 16.02px;
+      }
+
+      .st1, .st2, .st3 {
+        font-weight: 700;
+      }
+
+      .st1, .st3 {
+        font-family: RobotoCondensed-Bold, 'Roboto Condensed';
+      }
+
+      .st2 {
+        font-family: GoodPro-NarrBold, 'Good Pro';
+        font-size: 19.5px;
+      }
+
+      .st3 {
+        font-size: 16.97px;
+        letter-spacing: -.02em;
+      }
+    </style>
+  </defs>
+  <text class="st2" transform="translate(1.55 30.45)"><tspan x="0" y="0">FOUNDERS</tspan></text>
+  <text class="st1" transform="translate(11.46 13.69)"><tspan x="0" y="0">THE</tspan></text>
+  <g>
+    <g>
+      <path class="st0" d="M25.21,47.23h3.44l5.18-7.33-5.28-7.23h-3.44l5.13,7.33-5.02,7.23ZM38.66,32.68h-3.13l-2.5,3.51,1.59,2.15,4.05-5.66ZM38.76,47.23l-4.15-5.76-1.56,2.17,2.48,3.59h3.23Z"/>
+      <polygon class="st0" points="25.21 47.23 30.24 40 25.11 32.68 28.55 32.68 33.83 39.9 28.65 47.23 25.21 47.23"/>
+      <polygon class="st0" points="38.76 47.23 35.53 47.23 33.05 43.64 34.61 41.47 38.76 47.23"/>
+      <polygon class="st0" points="38.66 32.68 34.62 38.33 33.03 36.18 35.53 32.68 38.66 32.68"/>
+    </g>
+    <text class="st3" transform="translate(16.12 45.85)"><tspan x="0" y="0" xml:space="preserve">E    CHANGE</tspan></text>
+  </g>
+</svg>
